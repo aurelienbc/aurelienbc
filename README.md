@@ -1,7 +1,7 @@
 ### Hi, I'm Aurélien Babic 👋
 
 **Data Scientist & ML Engineer** — Dual degree from **ENSEA** (Big Data & AI) & **Mines Paris – Dauphine PSL** (Applied Mathematics).  
-I design and deploy end-to-end **Machine Learning, Deep Learning (PyTorch), and Generative AI** systems. Currently open to full-time roles (**CDI**) in Paris.
+I design and deploy end-to-end **Machine Learning, Deep Learning (PyTorch), and Generative AI** systems. 
 
 **Track record**
 - **AXA (Direct Assurance)** — Built & deployed a production car-insurance recommendation engine (`Python`, `SQL`, `PySpark`, `Azure Databricks`, `CatBoost`) **.
